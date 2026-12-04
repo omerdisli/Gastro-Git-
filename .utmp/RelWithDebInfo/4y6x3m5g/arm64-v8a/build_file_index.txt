@@ -1,0 +1,2 @@
+C:\Users\Mkagan\Downloads\gastrohackers\gastrohackers\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\Mkagan\Downloads\gastrohackers\gastrohackers\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

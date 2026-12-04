@@ -9,8 +9,11 @@ public class DraggableFood : MonoBehaviour
         var plate = PlateSurface.Instance;
         bool hasPlate = plate != null && plate.isSet;
 
+        // Eğer tabak varsa, gelen noktayı kesinlikle tabağın içine hapset
         if (hasPlate && plate.keepInsidePlate)
+        {
             surfacePoint = plate.ClampInside(surfacePoint);
+        }
 
         tableY = surfacePoint.y;
         transform.rotation = rotation;
@@ -26,11 +29,12 @@ public class DraggableFood : MonoBehaviour
         float targetY = surfacePoint.y;
         if (hasPlate && plate.IsInside(surfacePoint)) targetY += plate.thickness;
 
-        transform.position += Vector3.up * (targetY - bounds.min.y);
+        transform.position = new Vector3(transform.position.x, targetY + (transform.position.y - bounds.min.y), transform.position.z);
     }
 
     public void MoveOnSurface(Vector3 surfacePoint)
     {
+        // Sürükleme sırasında da sınırların dışına çıkmasını engellemek için doğrudan SetOnSurface çağırıyoruz
         SetOnSurface(surfacePoint, transform.rotation);
     }
 

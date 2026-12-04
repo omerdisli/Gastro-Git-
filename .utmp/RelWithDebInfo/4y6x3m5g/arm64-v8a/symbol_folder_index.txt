@@ -1,0 +1,1 @@
+C:\Users\Mkagan\Downloads\gastrohackers\gastrohackers\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\4y6x3m5g\obj\arm64-v8a

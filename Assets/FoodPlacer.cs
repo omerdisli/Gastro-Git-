@@ -1,15 +1,15 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.XR.ARFoundation;
 using UnityEngine.XR.ARSubsystems;
 
+// Sahnedeki yemekleri parmakla sürükler. Girdi artık PointerInput üzerinden okunuyor.
 [RequireComponent(typeof(ARRaycastManager))]
 public class FoodPlacer : MonoBehaviour
 {
     ARRaycastManager raycastManager;
     Camera cam;
-    Transform dragged;
+    DraggableFood dragged;
     static List<ARRaycastHit> hits = new List<ARRaycastHit>();
 
     void Awake()
@@ -20,40 +20,50 @@ public class FoodPlacer : MonoBehaviour
 
     void Update()
     {
-        if (Input.touchCount == 0) { dragged = null; return; }
-
-        Touch touch = Input.GetTouch(0);
-
-        switch (touch.phase)
+        // Sos dökerken aynı dokunuşla yemek sürüklenmesin
+        if (SauceSimulator.Instance != null && SauceSimulator.Instance.IsInputAllowed)
         {
-            case TouchPhase.Began:
-                if (EventSystem.current.IsPointerOverGameObject(touch.fingerId)) break;
-
-                Ray ray = cam.ScreenPointToRay(touch.position);
-                if (Physics.Raycast(ray, out RaycastHit physHit))
-                {
-                    var food = physHit.collider.GetComponentInParent<DraggableFood>();
-                    if (food != null) dragged = food.transform;
-                }
-                break;
-
-            case TouchPhase.Moved:
-                if (dragged != null &&
-                    raycastManager.Raycast(touch.position, hits, TrackableType.PlaneWithinPolygon))
-                {
-                    dragged.position = hits[0].pose.position;
-                }
-                break;
-
-            case TouchPhase.Ended:
-            case TouchPhase.Canceled:
-                if (dragged != null &&
-                    EventSystem.current.IsPointerOverGameObject(touch.fingerId))
-                {
-                    Destroy(dragged.gameObject); // butonların üstüne bırakıldı: sil
-                }
-                dragged = null;
-                break;
+            dragged = null;
+            return;
         }
+
+        if (!PointerInput.Read(out Vector2 pos, out bool began, out bool overUI))
+        {
+            dragged = null;
+            return;
+        }
+
+        if (cam == null) cam = Camera.main;
+
+        if (began)
+        {
+            dragged = null;
+            if (overUI || cam == null) return;
+
+            Ray ray = cam.ScreenPointToRay(pos);
+            if (Physics.Raycast(ray, out RaycastHit physHit, 5f, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
+                dragged = physHit.collider.GetComponentInParent<DraggableFood>();
+        }
+        else if (dragged != null && TryGetSurfacePoint(pos, out Vector3 target))
+        {
+            // Tabağa sınırlama DraggableFood.SetOnSurface içinde yapılıyor
+            dragged.MoveOnSurface(target);
+        }
+    }
+
+    bool TryGetSurfacePoint(Vector2 screenPos, out Vector3 point)
+    {
+        var plate = PlateSurface.Instance;
+        if (plate != null && plate.isSet && plate.RaycastScreen(cam, screenPos, out point))
+            return true;
+
+        if (raycastManager.Raycast(screenPos, hits, TrackableType.PlaneWithinPolygon))
+        {
+            point = hits[0].pose.position;
+            return true;
+        }
+
+        point = default;
+        return false;
     }
 }
