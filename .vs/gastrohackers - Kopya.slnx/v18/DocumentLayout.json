@@ -23,16 +23,28 @@
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\saucemenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\emiro\\onedrive\\desktop\\gastrohackers - kopya\\assets\\platecalibrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\platecalibrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\emiro\\onedrive\\desktop\\gastrohackers - kopya\\assets\\pointerinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\pointerinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\emiro\\onedrive\\desktop\\gastrohackers - kopya\\assets\\platesurface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\platesurface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\emiro\\onedrive\\desktop\\gastrohackers - kopya\\assets\\platecalibrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\platecalibrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\emiro\\onedrive\\desktop\\gastrohackers - kopya\\assets\\saucedebughud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\saucedebughud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\emiro\\onedrive\\desktop\\gastrohackers - kopya\\assets\\saucecolorbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\saucecolorbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\emiro\\onedrive\\desktop\\gastrohackers - kopya\\assets\\platedetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\platedetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,24 +54,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
+              "Title": "PlateDetector.cs",
+              "DocumentMoniker": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\PlateDetector.cs",
+              "RelativeDocumentMoniker": "Assets\\PlateDetector.cs",
+              "ToolTip": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\PlateDetector.cs",
+              "RelativeToolTip": "Assets\\PlateDetector.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAjwD4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:22:46.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SauceColorButton.cs",
+              "DocumentMoniker": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\SauceColorButton.cs",
+              "RelativeDocumentMoniker": "Assets\\SauceColorButton.cs",
+              "ToolTip": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\SauceColorButton.cs",
+              "RelativeToolTip": "Assets\\SauceColorButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:02:29.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SauceDebugHUD.cs",
+              "DocumentMoniker": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\SauceDebugHUD.cs",
+              "RelativeDocumentMoniker": "Assets\\SauceDebugHUD.cs",
+              "ToolTip": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\SauceDebugHUD.cs",
+              "RelativeToolTip": "Assets\\SauceDebugHUD.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:01:04.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "PlateCalibrator.cs",
               "DocumentMoniker": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\PlateCalibrator.cs",
               "RelativeDocumentMoniker": "Assets\\PlateCalibrator.cs",
               "ToolTip": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\PlateCalibrator.cs",
               "RelativeToolTip": "Assets\\PlateCalibrator.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBsAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBsAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T15:56:02.503Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "PlateSurface.cs",
               "DocumentMoniker": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\PlateSurface.cs",
               "RelativeDocumentMoniker": "Assets\\PlateSurface.cs",
@@ -72,7 +123,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "PointerInput.cs",
               "DocumentMoniker": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\PointerInput.cs",
               "RelativeDocumentMoniker": "Assets\\PointerInput.cs",
@@ -143,7 +194,7 @@
               "RelativeDocumentMoniker": "Assets\\SauceCustomizer.cs",
               "ToolTip": "C:\\Users\\emiro\\OneDrive\\Desktop\\gastrohackers - Kopya\\Assets\\SauceCustomizer.cs",
               "RelativeToolTip": "Assets\\SauceCustomizer.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAwB0AAABQAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowC0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T08:12:20.425Z",
               "EditorCaption": ""
